@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview - Pawon Salam Mobile App Mockups</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            width: 100%;
+            background: white;
+            border-radius: 24px;
+            padding: 48px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2d3748;
+            margin-bottom: 16px;
+            font-size: 42px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #718096;
+            margin-bottom: 48px;
+            font-size: 18px;
+        }
+        
+        .mockup-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            margin-bottom: 48px;
+        }
+        
+        .mockup-card {
+            background: #f7fafc;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .mockup-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+        
+        .mockup-card h3 {
+            color: #2d3748;
+            margin-bottom: 16px;
+            font-size: 20px;
+            text-align: center;
+        }
+        
+        .mockup-image {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tech-info {
+            background: #edf2f7;
+            border-radius: 16px;
+            padding: 32px;
+            margin-top: 32px;
+        }
+        
+        .tech-info h2 {
+            color: #2d3748;
+            margin-bottom: 24px;
+            font-size: 28px;
+        }
+        
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+        
+        .tech-item {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .tech-item h4 {
+            color: #2d3748;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+        
+        .tech-item p {
+            color: #718096;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            background: #48bb78;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📱 Pawon Salam Mobile App</h1>
+        <p class="subtitle">Preview Mockup Design - Employee Management Application</p>
+        
+        <div class="mockup-grid">
+            <div class="mockup-card">
+                <h3>🔐 Login Screen</h3>
+                <img src="C:/Users/ASUS/.gemini/antigravity/brain/1dca2659-2191-41d9-8785-3663bdbe1159/mobile_login_screen_1764368584836.png" 
+                     alt="Login Screen" 
+                     class="mockup-image">
+            </div>
+            
+            <div class="mockup-card">
+                <h3>🏠 Dashboard Home</h3>
+                <img src="C:/Users/ASUS/.gemini/antigravity/brain/1dca2659-2191-41d9-8785-3663bdbe1159/mobile_dashboard_home_1764368601701.png" 
+                     alt="Dashboard Home" 
+                     class="mockup-image">
+            </div>
+            
+            <div class="mockup-card">
+                <h3>✅ Check-In Screen</h3>
+                <img src="C:/Users/ASUS/.gemini/antigravity/brain/1dca2659-2191-41d9-8785-3663bdbe1159/mobile_checkin_screen_1764368618413.png" 
+                     alt="Check-In Screen" 
+                     class="mockup-image">
+            </div>
+            
+            <div class="mockup-card">
+                <h3>📅 Schedule Calendar</h3>
+                <img src="C:/Users/ASUS/.gemini/antigravity/brain/1dca2659-2191-41d9-8785-3663bdbe1159/mobile_schedule_calendar_1764368634680.png" 
+                     alt="Schedule Calendar" 
+                     class="mockup-image">
+            </div>
+        </div>
+        
+        <div class="tech-info">
+            <h2>🔧 Technical Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <h4>Backend</h4>
+                    <p>Express.js + TypeScript<br>SQLite + Prisma ORM<br>JWT Authentication<br>Port: 3001</p>
+                </div>
+                <div class="tech-item">
+                    <h4>Frontend (Web)</h4>
+                    <p>React + Vite<br>TailwindCSS<br>Zustand State Management<br>Port: 5173</p>
+                </div>
+                <div class="tech-item">
+                    <h4>Mobile (Future)</h4>
+                    <p>React Native / Flutter<br>Material Design<br>Indonesian Language<br>iOS + Android</p>
+                </div>
+                <div class="tech-item">
+                    <h4>Features</h4>
+                    <p>✅ PIN Bypass Aktif<br>✅ Mock Data Ready<br>✅ Database: SQLite<br>✅ CORS Configured</p>
+                </div>
+            </div>
+            <span class="status-badge">✓ Ready to Build Backend</span>
+        </div>
+    </div>
+</body>
+</html>

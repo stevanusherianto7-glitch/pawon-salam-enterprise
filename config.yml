@@ -1,0 +1,7 @@
+tunnel: df7d0bb3-3a51-4315-8000-a710cc6d539f
+credentials-file: C:\Users\ASUS\.cloudflared\df7d0bb3-3a51-4315-8000-a710cc6d539f.json
+
+ingress:
+  - hostname: api.pawonsalam.my.id
+    service: http://localhost:3000
+  - service: http_status:404
